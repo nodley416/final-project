@@ -20,6 +20,8 @@
 	</nav>
 
 	<h2>Welcome to my Page</h2>
+
+	<h3 id="greeting"></h3>
 	
 	<section>
 	<p>This page is going to be where I update things I find interesting or things I accomplish and wish to publish online. With the first thing being, this page!</p>
@@ -36,7 +38,6 @@
 	<tr><td>Corsair LPX DDR4 32GBx2 3600mhz</td></tr>
 	<tr><td>Crucial P3 Plus Gen 4 2TB NVMe SSD</td></tr>
 	<tr><td>EVGA 750w Gold Rated PSU</tr></td>
-	</tr>
 	</table>
 
 	<h2>Extra links</h2>
@@ -49,9 +50,26 @@
 	<a class="bottom" href="#part0">Back to Top</a>
 
 <footer>
+<hr>
+</br>
 <p>This page was created by Ryan &copy; 2026</p>
 </footer>
 	</div>
 </div>
+
+<p id="greeting"></p>
+<script>
+const time = new Date().getHours();
+let greeting;
+if (time < 10) {
+	greeting = "Good morning";
+} else if (time < 20) {
+	greeting = "Good day";
+} else {
+	greeting = "Good evening";
+}
+
+document.getElementById("greeting").innerHTML = greeting;
+</script>
 </body>
 </html>
